@@ -1,0 +1,5 @@
+id,asset_id,alarm_time,alarm_type,severity,cleared_time
+1,PS-001,2025-09-14T03:10:00,High Wet Well,High,2025-09-14T03:25:00
+2,PS-001,2025-09-16T04:05:00,High Wet Well,High,2025-09-16T04:30:00
+3,PS-002,2025-10-06T01:20:00,Pump Fail,Medium,2025-10-06T01:50:00
+4,MH-010,2025-09-21T12:00:00,Level High,Medium,2025-09-21T12:10:00

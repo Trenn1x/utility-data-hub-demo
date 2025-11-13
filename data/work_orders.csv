@@ -1,0 +1,6 @@
+id,asset_id,opened_date,closed_date,priority,status,district,description
+1,PS-001,2025-10-01,2025-10-03,High,Closed,North,Overflow alarm investigation
+2,PS-002,2025-10-05,,Medium,Open,Central,Pump #2 vibration
+3,MH-010,2025-09-20,,High,Open,North,Backed up manhole
+4,GR-004,2025-09-25,2025-10-01,Low,Closed,South,Grounds cleanup
+5,PS-001,2025-09-15,,High,Open,North,Repeated wet well high level
